@@ -1,0 +1,3 @@
+To import this LibraryDen mini course, download the common cartridge file in the code section of this repository.  Import it as a common cartridge file into your online course system.  Exactly how this is done will vary according to what system your school uses, so we suggest doing an internet search on how to import common cartridge files into your specific course system. 
+
+After importing into your course, you'll need to update the links in LibraryDen to point to your own library's instructional pages, so that your students are directed to tutorials specific to your library.
